@@ -1,0 +1,19 @@
+{
+  "dpp_record": {
+    "unique_battery_id": "EU-BAT-2027-000142",
+    "manufacturer_name": "Helios Energy Systems GmbH",
+    "battery_model": "HES-IND-100",
+    "category": "Industrial >2kWh",
+    "manufacturing_place": "Munich, Germany",
+    "manufacturing_date": "2026-11-15",
+    "weight_kg": 42.5,
+    "chemistry": "LFP",
+    "rated_capacity_ah": 200.0,
+    "nominal_voltage_v": 51.2,
+    "rated_energy_kwh": 10.24,
+    "hazardous_substances": [],
+    "carbon_footprint_kg_co2e": null,
+    "due_diligence_report_url": null
+  },
+  "sha256_anchor": "8af4364273ebd31eb134b66c309ae794fab3ff6b769055f454d7b14f68efacc1"
+}
