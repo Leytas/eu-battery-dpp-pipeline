@@ -4,13 +4,13 @@ A lightweight Python pipeline that extracts technical specifications from unstru
 
 ## Architecture
 
-\\\mermaid
+```mermaid
 flowchart LR
     A[Supplier PDF] --> B[PyMuPDF Extractor]
     B --> C[Pydantic Validator]
     C -->|Valid| D[Canonical JSON + SHA-256 Hash]
     C -->|Invalid| E[Field-Level Error Report]
-\\\
+```
 
 ## Compliance Notes
 * **Mandatory Feb 2027 fields:** Serial/ID, manufacturer, model, category, plant, date, weight, chemistry, capacity, voltage, and energy.
@@ -18,13 +18,13 @@ flowchart LR
 
 ## Quick Start
 
-\\\ash
+```bash
 pip install -r requirements.txt
 python src/make_sample_pdf.py
 python -m src.main
 python -m pytest
-\\\
+```
 
 ## Example Output
-* \data/supplier_valid.pdf\ → Generates \data/supplier_valid_dpp.json\ with a SHA-256 digest.
-* \data/supplier_broken.pdf\ → Rejected automatically with exact missing/invalid field diagnostics.
+* `data/supplier_valid.pdf` → Generates `data/supplier_valid_dpp.json` with a SHA-256 digest.
+* `data/supplier_broken.pdf` → Rejected automatically with exact missing/invalid field diagnostics.
